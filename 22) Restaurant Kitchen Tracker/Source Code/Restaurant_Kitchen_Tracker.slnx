@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ResturantKitchenTracker/Resturantkitchentracker.vcxproj" Id="6dd6bf4d-ae2f-4978-b4b6-c7cee012f11e" />
+</Solution>
